@@ -104,32 +104,45 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Agentspodium Com Agentic Access](https://apis.io/agentic-access/agentspodium-com/agentspodium-com-agentic-access/)
+- [AgentsPodium Agentic Access](https://apis.io/agentic-access/agentspodium-com/agentspodium-com-agentic-access/)
 
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Agentspodium Com Openapi Overlay](https://apis.io/overlays/agentspodium-com/agentspodium-com-openapi-overlay/)
+- [AgentsPodium Openapi Overlay](https://apis.io/overlays/agentspodium-com/agentspodium-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AgentsPodium API Rules](https://apis.io/rules/agentspodium-com/agentspodium-com-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Agentspodium Com Authentication](https://apis.io/security/agentspodium-com/agentspodium-com-authentication/)
-- [Agentspodium Com Domain Security](https://apis.io/security/agentspodium-com/agentspodium-com-domain-security/)
+- [AgentsPodium Authentication](https://apis.io/security/agentspodium-com/agentspodium-com-authentication/)
+- [AgentsPodium Domain Security](https://apis.io/security/agentspodium-com/agentspodium-com-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Agentspodium Com Plans Pricing](https://apis.io/plans/agentspodium-com/agentspodium-com-plans-pricing/)
+- [AgentsPodium Plans Pricing](https://apis.io/plans/agentspodium-com/agentspodium-com-plans-pricing/)
+- [AgentsPodium Price Estimates](https://apis.io/plans/agentspodium-com/agentspodium-com-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Agentspodium Com Rate Limits](https://apis.io/rate-limits/agentspodium-com/agentspodium-com-rate-limits/)
+- [AgentsPodium Rate Limits](https://apis.io/rate-limits/agentspodium-com/agentspodium-com-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [AgentsPodium Finops](https://apis.io/finops/agentspodium-com/agentspodium-com-finops/)
 
 ## Where to find this API
 
@@ -146,18 +159,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.3** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 56.4 |
-| Contract governance | 18.2 |
-| Operational transparency | 55.3 |
+| Contract quality | 61.8 |
+| Contract governance | 31.8 |
+| Operational transparency | 50.0 |
 | Developer ergonomics | 59.5 |
-| Access clarity | 55.3 |
+| Access clarity | 44.7 |
 
-**Agent readiness 53.0** — agent-ready (gated down from agent-native)
+**Agent readiness 52.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -182,8 +195,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agentspodium-com/](https://apis.io/providers/agentspodium-com/).
 
